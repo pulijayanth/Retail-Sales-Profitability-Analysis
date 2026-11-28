@@ -6,9 +6,9 @@ An end-to-end retail sales analysis built in Microsoft Excel 365. The workbook t
 
 ## Dashboard preview
 
-![Retail Sales & Profitability dashboard](Dashboard.png,Dashboard_Screenshot.png)
+<img width="1822" height="722" alt="Dashboard" src="https://github.com/user-attachments/assets/7c7b1b7d-b6c0-4ba3-8d98-ecfaa566be67" />
+<img width="1497" height="582" alt="Dashboard_Screenshot" src="https://github.com/user-attachments/assets/04225289-b86b-4a19-840e-c675bb593f44" />
 
-> Add the completed dashboard image to the repository root as `Dashboard_Screenshot.png`. Until then, the image above will appear broken on GitHub.
 
 ## Project goals
 
